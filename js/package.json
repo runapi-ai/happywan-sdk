@@ -1,0 +1,74 @@
+{
+  "name": "@runapi.ai/happywan",
+  "runapi": {
+    "slug": "happywan"
+  },
+  "version": "0.2.0",
+  "description": "RunAPI HappyWan SDK for video generation, frame-guided generation, multi-reference video, video editing, and video extension in JavaScript, Python, Ruby, Go, Java, and PHP",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@runapi.ai/core": "^0.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^4.1.11",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.11"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "runapi",
+    "runapi-ai",
+    "happywan",
+    "api",
+    "sdk",
+    "typescript",
+    "python",
+    "ruby",
+    "golang",
+    "java",
+    "maven",
+    "gradle",
+    "video-generation",
+    "text-to-video",
+    "video-api",
+    "happywan-ai-api"
+  ],
+  "author": "RunAPI",
+  "license": "Apache-2.0",
+  "homepage": "https://runapi.ai/models/happywan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runapi-ai/happywan-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/runapi-ai/happywan-sdk/issues"
+  }
+}
